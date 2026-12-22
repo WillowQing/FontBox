@@ -1,6 +1,15 @@
 # FontBox · 字匣
 
-![FontBox · 字匣](fontbox-social-preview.png)
+**[▶ 观看 60 秒宣传片](https://willowqing.github.io/FontBox/)**　·　**[免费下载 Windows x64 版 · v1.9.2](https://github.com/WillowQing/FontBox/releases/tag/v1.9.2)**
+
+<a href="https://willowqing.github.io/FontBox/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/film-cover.png">
+    <img src="media/fontbox-v7.webp" width="100%" alt="点击播放字匣 60 秒横版宣传片，体验海报试字、字体对比和项目交接">
+  </picture>
+</a>
+
+点击画面可开启声音、全屏观看或跳到指定片段。 [下载 1080p 原片](https://github.com/WillowQing/FontBox/releases/download/v1.9.2/ZiXia-FontBox-V7-1080p.mp4)
 
 **面向中文设计工作流的 Windows 字体管理工具。免费公测，本地运行，无需账号。**
 
@@ -8,7 +17,7 @@
 
 把常用字体收进自己的匣子：预览、收藏、归类、对比，再应用到 Photoshop 或 Illustrator。
 
-[免费下载 Windows x64 版 · v1.9.2](https://github.com/WillowQing/FontBox/releases/tag/v1.9.2) · [反馈问题](https://github.com/WillowQing/FontBox/issues) · [使用说明](使用说明.md)
+[反馈问题](https://github.com/WillowQing/FontBox/issues) · [使用说明](使用说明.md)
 
 > 本仓库用于软件下载、使用说明和问题反馈，暂不公开开发源码。软件免费使用不等于字体获得免费商用授权。
 
@@ -114,5 +123,3 @@
 本项目暂未提供开源许可。软件免费使用说明见 [免费使用说明](免费使用说明.md)；第三方组件保留各自许可，见 [第三方组件说明](第三方组件说明.md)。程序不附赠字体授权，字体可预览、已安装或被自动分类均不代表可免费商用。
 
 欢迎通过 [Issues](https://github.com/WillowQing/FontBox/issues) 反馈：操作系统版本、字匣版本、复现步骤、预期与实际结果。涉及 Adobe 联动时附上 PS / AI 版本；请勿公开上传付费字体、许可证合同或含个人路径的完整资料库。
-
-
