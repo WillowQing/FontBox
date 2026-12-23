@@ -1,6 +1,6 @@
 # FontBox · 字匣
 
-**[免费下载 Windows x64 版 · v2.4.1](https://github.com/WillowQing/FontBox/releases/tag/v2.4.1)**　·　[▶ 观看基础功能演示](https://willowqing.github.io/FontBox/)
+**[免费下载 Windows x64 版 · v2.4.1](https://github.com/WillowQing/FontBox/releases/tag/v2.4.1)**　·　[▶ 观看 v2.4.1 宣传片](https://willowqing.github.io/FontBox/)
 
 [![字体管理神器 · 找字体、比字体、查版权、全搞定](media/film-cover.png)](https://willowqing.github.io/FontBox/)
 
@@ -18,13 +18,13 @@
 
 [查看更新记录](CHANGELOG.md) · [使用说明](使用说明.md) · [反馈问题](https://github.com/WillowQing/FontBox/issues)
 
-### 宣传封面与基础功能演示
+### v2.4.1 宣传片与封面
 
 <a href="media/film-cover-portrait.png"><img width="320" src="media/film-cover-portrait.png" alt="字匣 2.4 竖版宣传封面"></a>
 
-[横版封面 1920×1080](media/film-cover.png) · [竖版封面 3:4](media/film-cover-portrait.png) · [观看历史版基础功能演示](https://willowqing.github.io/FontBox/) · [下载原演示视频](https://github.com/WillowQing/FontBox/releases/download/v1.9.2/ZiXia-FontBox-V7-1080p.mp4)
+[横版封面 1920×1080](media/film-cover.png) · [竖版封面 3:4](media/film-cover-portrait.png) · [分段观看宣传片](https://willowqing.github.io/FontBox/) · [下载 MP4 原片 · 1080p / 60 帧](https://github.com/WillowQing/FontBox/releases/download/v2.4.1/FontBox-v2.4.1-1080p60.mp4)
 
-演示视频为此前版本，最新版以使用说明及本机界面为准。
+以中秋礼盒为例，看看如何同屏比较字体、找回项目用字、核对商用许可，再从 PSD 或 PDF 兼容的 AI 文件中匹配字体并打包。
 
 本仓库用于软件下载、使用说明和问题反馈。商用范围资料仅供核对，以字体具体版本及权利人的原始许可为准。
 
