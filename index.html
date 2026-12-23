@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f4f7ff">
-<title>一分钟认识字匣 FontBox · Windows 本地字体管理工具</title>
-<meta name="description" content="在同一张海报上试字，按项目整理字体，再把设计稿中的用字打包交接。观看字匣横版宣传片，下载 Windows 版。">
-<meta property="og:title" content="一分钟认识字匣 FontBox">
+<title>字匣 FontBox 2.4.1 宣传片 · Windows 本地字体管理工具</title>
+<meta name="description" content="看字匣如何预览和对比字体、整理中秋礼盒项目、核对商用许可，再从设计稿中匹配并打包字体。">
+<meta property="og:title" content="字匣 FontBox 2.4.1 宣传片">
 <meta property="og:image" content="https://willowqing.github.io/FontBox/cover.png">
 <link rel="icon" href="logo.png">
 <style>
@@ -24,8 +24,8 @@ svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.8;fill:none;stroke
 section{display:grid;align-items:center;grid-template-columns:minmax(0,1fr) clamp(250px,21vw,322px);gap:clamp(26px,3vw,55px)}
 video{width:100%;display:block;aspect-ratio:16/9;background:#111f46;border-radius:16px;box-shadow:0 18px 54px #1434791f}
 h1{margin:0 0 16px;font-size:clamp(23px,2vw,30px);letter-spacing:-.03em}
-nav{display:grid;gap:4px}
-.chapter{position:relative;font-size:clamp(14px,1.05vw,17px);padding:clamp(9px,1.2vh,14px) 12px;gap:17px;border-radius:9px;text-align:left}
+.intro h1{margin:0}.intro p{margin:4px 0 14px;color:var(--slate);font-size:14px}nav{display:grid;gap:3px}
+.chapter{position:relative;font-size:clamp(14px,1.05vw,17px);padding:clamp(6px,.95vh,12px) 12px;gap:17px;border-radius:9px;text-align:left}
 .chapter:hover,.audio:hover{background:#dfe8ff;color:var(--blue)}
 .chapter[aria-current]{background:var(--blue);color:white;font-weight:600}
 time{font:600 .87em/1.25 ui-monospace,Consolas,monospace;opacity:.83}
@@ -35,6 +35,7 @@ footer a{color:#244bd7;font-weight:600}#issue{color:#8b330c;font-size:15px}#issu
 @media(max-width:970px){main{max-width:820px}section{display:block}aside{margin-top:22px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px 6px}h1{margin:0;font-size:21px}.audio{margin:0;grid-column:2;grid-row:1}nav{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:6px}.chapter{padding:12px;gap:12px}}
 @media(max-width:620px){main{padding:18px 0;justify-content:flex-start;gap:20px}video{border-radius:10px}.links{gap:12px}.download{font-size:13px;padding:9px 12px;gap:6px}.download svg{width:16px}.brand{gap:5px}.repo{display:none}.chapter{gap:9px;padding:12px 7px;font-size:13px}.audio{font-size:13px;padding:7px}.audio svg{width:17px}h1{font-size:18px}footer{font-size:13px}footer span{width:100%;order:3}}
 @media(max-width:375px){nav{grid-template-columns:1fr}.brand{font-size:17px}}
+@media(max-width:970px){.intro p{margin-bottom:2px}}@media(max-width:420px){.chapter{font-size:12px;padding:10px 3px;gap:6px}.links{gap:0}.brand{font-size:16px}.download{font-size:12px;padding:9px}.intro p{font-size:12px}}
 </style>
 </head>
 <body>
@@ -45,23 +46,23 @@ footer a{color:#244bd7;font-weight:600}#issue{color:#8b330c;font-size:15px}#issu
 <a class="download" href="https://github.com/WillowQing/FontBox/releases/tag/v2.4.1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>免费下载 Windows 版 2.4.1</a></div>
 </header>
 <section>
-<div><video aria-label="字匣 FontBox 横版宣传片" id="film" src="https://github.com/WillowQing/FontBox/releases/download/v1.9.2/ZiXia-FontBox-V7-1080p.mp4" poster="cover.png" playsinline muted autoplay preload="metadata" controls></video>
-<p id="issue" hidden>视频暂时无法播放。<a href="https://github.com/WillowQing/FontBox/releases/download/v1.9.2/ZiXia-FontBox-V7-1080p.mp4">下载 MP4</a> 或 <a href="https://github.com/WillowQing/FontBox#readme">查看项目主页</a>。</p></div>
+<div><video aria-label="字匣 FontBox 2.4.1 横版宣传片" id="film" src="https://github.com/WillowQing/FontBox/releases/download/v2.4.1/FontBox-v2.4.1-1080p60.mp4" poster="cover.png" playsinline muted autoplay preload="metadata" controls></video>
+<p id="issue" hidden>视频暂时无法播放。<a href="https://github.com/WillowQing/FontBox/releases/download/v2.4.1/FontBox-v2.4.1-1080p60.mp4">下载 MP4</a> 或 <a href="https://github.com/WillowQing/FontBox#readme">查看项目主页</a>。</p></div>
 <aside>
-<h1>一分钟认识字匣</h1><p>早期版本功能演示 · 最新版 v2.4.1 见下载入口</p>
+<div class="intro"><h1>认识字匣 2.4.1</h1><p>01:10　·　1080p　·　60 帧</p></div>
 <nav aria-label="跳转到片段"></nav>
 <button type="button" class="audio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg><span>开启声音</span></button>
 </aside>
 </section>
-<footer><span>字匣 FontBox · 开发者 Willow</span><a href="https://github.com/WillowQing/FontBox#readme">查看项目与使用说明 ↗</a><a href="https://github.com/WillowQing/FontBox/releases/download/v1.9.2/ZiXia-FontBox-V7-1080p.mp4">下载横版原片 · 1080p</a><a href="cover-portrait.png">查看竖版封面 ↗</a></footer>
+<footer><span>字匣 FontBox · 开发者 Willow</span><a href="https://github.com/WillowQing/FontBox#readme">查看项目与使用说明 ↗</a><a href="https://github.com/WillowQing/FontBox/releases/download/v2.4.1/FontBox-v2.4.1-1080p60.mp4">下载原片 · MP4</a><a href="cover-portrait.png">查看竖版封面 ↗</a></footer>
 </main>
 <script>
 const video=document.querySelector('#film'),audio=document.querySelector('.audio');
-const parts=[[0,'扫描本机字体'],[5.5,'海报滚动试字'],[10.5,'查缺字与筛繁体'],[19.5,'按标签找字'],[23.5,'对比与导出长图'],[35.5,'PS / AI 换字'],[40,'中秋礼盒用字'],[50,'打包字体交接']];
+const parts=[[0,"扫描、导入与监听"],[5.8,"山海之间换字"],[10.2,"预览与缺字筛选"],[14.8,"对比、标签与主题"],[22.3,"中秋礼盒分组"],[29.6,"六款软件联动"],[37.1,"离线核对许可"],[50.1,"分享字体搭配"],[53.8,"分析 PSD 与 AI"],[60.6,"三种交付方式"]];
 function play(){video.play().catch(()=>{})}
 const buttons=parts.map(([start,name])=>{
  const btn=document.createElement('button'),time=document.createElement('time');
- btn.className='chapter';time.textContent='00:'+String(Math.floor(start)).padStart(2,'0');
+ btn.className='chapter';time.textContent=[Math.floor(start/60),Math.floor(start%60)].map(n=>String(n).padStart(2,'0')).join(':');
  btn.append(time,document.createTextNode(name));btn.onclick=()=>{video.currentTime=start;play()};
  document.querySelector('nav').append(btn);return btn
 });
