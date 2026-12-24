@@ -1,6 +1,6 @@
 # FontBox · 字匣
 
-**[免费下载 Windows x64 版 · v2.4.1](https://github.com/WillowQing/FontBox/releases/tag/v2.4.1)**　·　[▶ 观看 v2.4.1 宣传片](https://willowqing.github.io/FontBox/)
+**[字匣 FontBox 官网 · 国内下载 Windows 版](https://fontbox.starwithwillow.com/)**　·　**[GitHub 备用下载 · v2.4.1](https://github.com/WillowQing/FontBox/releases/tag/v2.4.1)**　·　[▶ 观看 v2.4.1 宣传片](https://willowqing.github.io/FontBox/)
 
 [![字体管理神器 · 找字体、比字体、查版权、全搞定](media/film-cover.png)](https://willowqing.github.io/FontBox/)
 
