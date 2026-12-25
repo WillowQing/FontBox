@@ -10,9 +10,9 @@
 
 ## 字方使用教程
 
-- [在 Windows 上批量预览本地字体，检查一句话里缺了哪些字](guides/windows-font-preview.md)
-- [用 A/B 对比挑选标题字体，保存自己的搭配](guides/compare-fonts.md)
-- [在 Photoshop 和 Illustrator 中替换文字图层或文字对象的字体](guides/ps-ai-fonts.md)
+- [在 Windows 上批量预览本地字体，检查一句话里缺了哪些字](https://fontinch.starwithwillow.com/windows-font-preview.html)
+- [用 A/B 对比挑选标题字体，保存自己的搭配](https://fontinch.starwithwillow.com/compare-fonts.html)
+- [在 Photoshop 和 Illustrator 中替换文字图层或文字对象的字体](https://fontinch.starwithwillow.com/ps-ai-fonts.html)
 
 ## 先看同一句话，再选字体
 
