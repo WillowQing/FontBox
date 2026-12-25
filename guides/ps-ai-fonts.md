@@ -2,9 +2,9 @@
 
 在 Windows 上用字方 FontInch 1.0 给设计稿换字，先确认目标软件能识别所选字重。字方可以预览未安装的字体，联动换字还需要设计软件能用这款字体。
 
-![字方与 Photoshop 联动时的文字图层换字操作](../11-photoshop-link.png)
+![字方顶部联动栏中的 Ps、Ai 图标和检测连接按钮](../01-font-library.png)
 
-先复制一份设计稿试换。换完后核对换行、文字框边缘和标点位置。
+在「全部字体」上方找 Ps 和 Ai 图标。图中显示「PS 未启动」，打开 Photoshop 后再点「检测连接」。
 
 ## Photoshop 里选中一个可编辑文字图层
 
@@ -22,6 +22,6 @@
 
 先看标题末尾有没有多出一行，再检查区域文字框有没有溢出。若原来的排版更合适，在设计软件里撤销本次换字，再试另一款。
 
-字方 1.0 的 Windows 联动为试用功能，已在 Photoshop 2026 和 Illustrator 2026上测试。
+字方 1.0 的 Windows 联动为试用功能，已在 Photoshop 2026 和 Illustrator 2026 上测试。
 
 [查看六款设计软件的联动演示](https://fontinch.starwithwillow.com/#connect) · [字方 FontInch 官网与下载](https://fontinch.starwithwillow.com/) · [使用说明](../使用说明.md)
