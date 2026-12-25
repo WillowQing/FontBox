@@ -3,9 +3,9 @@
 **设计师的字体管理工具**  
 方寸之间，选字有方
 
-[![字方 FontInch 1.0](fontinch-social-preview.png)](https://fontbox.starwithwillow.com/)
+[![字方 FontInch 1.0](fontinch-social-preview.png)](https://fontinch.starwithwillow.com/)
 
-[官网与国内下载](https://fontbox.starwithwillow.com/) · [下载 Windows x64 便携版](https://github.com/WillowQing/FontBox/releases/tag/v1.0) · [观看宣传片](https://willowqing.github.io/FontBox/) · [使用说明](使用说明.md) · [反馈问题](https://github.com/WillowQing/FontBox/issues)
+[官网与国内下载](https://fontinch.starwithwillow.com/) · [下载 Windows x64 便携版](https://github.com/WillowQing/FontBox/releases/tag/v1.0) · [观看宣传片](https://willowqing.github.io/FontBox/) · [使用说明](使用说明.md) · [反馈问题](https://github.com/WillowQing/FontBox/issues)
 
 ## 先看同一句话，再选字体
 
