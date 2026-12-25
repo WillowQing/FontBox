@@ -1,11 +1,18 @@
 # 字方 FontInch 1.0
 
-**设计师的字体管理工具**  
-方寸之间，选字有方
+**字方 FontInch 1.0 是免费的 Windows 本地字体管理工具。** 输入设计稿上的一句话，就能批量预览字体、检查缺字、对比字重，再把选好的字体应用到 Photoshop 或 Illustrator。支持 Windows 64 位，解压即可使用。
+
+方寸之间，选字有方。
 
 [![字方 FontInch 1.0](fontinch-social-preview.png)](https://fontinch.starwithwillow.com/)
 
-[官网与国内下载](https://fontinch.starwithwillow.com/) · [下载 Windows x64 便携版](https://github.com/WillowQing/FontBox/releases/tag/v1.0) · [观看宣传片](https://willowqing.github.io/FontBox/) · [使用说明](使用说明.md) · [反馈问题](https://github.com/WillowQing/FontBox/issues)
+[字方 FontInch 官网与国内下载](https://fontinch.starwithwillow.com/) · [下载 Windows x64 便携版](https://github.com/WillowQing/FontBox/releases/tag/v1.0) · [观看宣传片](https://willowqing.github.io/FontBox/) · [使用说明](使用说明.md) · [反馈问题](https://github.com/WillowQing/FontBox/issues)
+
+## 字方使用教程
+
+- [在 Windows 上批量预览本地字体，检查一句话里缺了哪些字](guides/windows-font-preview.md)
+- [用 A/B 对比挑选标题字体，保存自己的搭配](guides/compare-fonts.md)
+- [在 Photoshop 和 Illustrator 中替换文字图层或文字对象的字体](guides/ps-ai-fonts.md)
 
 ## 先看同一句话，再选字体
 
